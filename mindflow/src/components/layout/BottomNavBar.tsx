@@ -5,11 +5,11 @@ import { Home, CheckSquare, Timer, BarChart2, Settings } from 'lucide-react';
 import { usePathname } from 'next/navigation';
 
 const navItems = [
-  { href: '/', label: 'Início', icon: Home },
-  { href: '/tasks', label: 'Tarefas', icon: CheckSquare },
-  { href: '/focus', label: 'Foco', icon: Timer },
-  { href: '/reports', label: 'Relatórios', icon: BarChart2 },
-  { href: '/settings', label: 'Configurações', icon: Settings },
+  { href: '/inicio', label: 'Início', icon: Home },
+  { href: '/tarefas', label: 'Tarefas', icon: CheckSquare },
+  { href: '/foco', label: 'Foco', icon: Timer },
+  { href: '/relatorios', label: 'Relatórios', icon: BarChart2 },
+  { href: '/configuracoes', label: 'Configurações', icon: Settings },
 ];
 
 export function BottomNavBar() {
